@@ -6,20 +6,9 @@
 - Meet link https://smhi-se.zoom.us/j/65787073048?pwd=DfQdaV1tg6LFLIhe48yPp4q3AKpbKF.1
 
 ## Participants
-| Name                     | Institute        | Arrival     | Departure    | Online | Notes |
+| Name                     | Institute        | Arrival     | Departure    | Online | Hotel                             | Notes |
 |--                        |--                |--           |--            |--      |--                                 |--     |
-| Xiaohua Yang        | DMI             | –  | –   | onsite |      |
-|
-| Swapan Mallick        | SMHI            | –  | –   | onsite |      |
-|
-|  Per Dahlgren        | MET Norway            | –  | –   | onsite |      |
-|
-| Kasper Tølløse       | DMI            | –  | –   | onsite |      |
-|
-| Harald Schyberg       | MET Norway            | –  | –   | online |      |
-|
-| Eivind Stoylen       | MET Norway            | –  | –   | online |      |
-|
+| Swapan Mallick           | SMHI             | Mon         | Thu        | onsite | -                                 |       |
 
 ## Agenda/topics
 * Machine learning for CARRA-2 Uncertainty Quantification
