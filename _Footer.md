@@ -34,7 +34,7 @@
 * 9.00-9:30: Updated git repository
 * 9:30 - 10:30: Discussion on utilization of ECMWF Anemoi or similar framework for machine learning (if any experts about the Anemoi system).
 
-- **Notes:
+### Notes
 
 * Anemoi is restricted for graph models, at the moment it is under development as mentioned by Jelena.
 
@@ -52,9 +52,9 @@
 * 12:00 - 13:00 Lunch Break
 * 13:00 - 13:30 : Work continue 
 * 13:30- 14:00: Talk with "Ivanov Mikhail from SMHI"
-### Notes
 
-- **Notes: Misha has presented the downscale work using a convolution neural network entitled "EC-Earth3 downscaling using ML in the European domain". 
+### Notes
+* Misha has presented the downscale work using a convolution neural network entitled "EC-Earth3 downscaling using ML in the European domain". 
 * Convolution NN needs more data as compared to the Diffusion model. 
 * Diffusion model can work with less data and it creates synthetic data.
 
