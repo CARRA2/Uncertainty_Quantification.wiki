@@ -67,3 +67,8 @@ https://docs.google.com/presentation/d/163HbwC2Do-0_jxM4Ff5qZ_D9ZvXbljPQumX77mwv
 
 ## INFORMATION
 
+
+## Pictures
+
+![Group](https://drive.google.com/file/d/13Lq8p08BiRcAeysfoyt6FOlLUe6AiXZh/view?usp=sharing)
+![Food](https://drive.google.com/file/d/1OgEb3p7Ef84ff5ksGBceb2fbCtQdl9Va/view?usp=sharing)
