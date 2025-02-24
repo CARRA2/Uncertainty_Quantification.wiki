@@ -33,12 +33,30 @@
 ### Tuesday 
 * 9.00-9:30: Updated git repository
 * 9:30 - 10:30: Discussion on utilization of ECMWF Anemoi or similar framework for machine learning (if any experts about the Anemoi system).
+
+- **Notes:
+
+* Anemoi is restricted for graph models, at the moment it is under development as mentioned by Jelena.
+
+* Simon Kamuk Christiansen from DMI provided a link to two Python scripts that outline the methodology for converting netCDF files to Zarr format. These scripts were utilized for the neural-LAM data loader, which loads data from Zarr into PyTorch tensors using the xarray Python package. The data must be properly chunked in the Zarr format to avoid the need for rechunking during training. During the training process, we load all individual chunks corresponding to the input and output timesteps for the items in each batch.
+
+* Additionally, xarray can directly load netCDF files, so you might be able to work with your existing data without any modifications. However, in our situation, we needed to rechunk the data to focus on the specific variables we intended to train on. This meant that each timestep was represented as a single chunk containing all the selected variables and grid points together.
+
+* https://github.com/mllam/neural-lam/blob/main/neural_lam/datastore/mdp.py#L69
+
+* https://github.com/mllam/neural-lam/blob/main/neural_lam/weather_dataset.py#L479
+
+
 * 10:30 - 11:00 Coffee break
 * 11:00 - 12:00 Work continue 
 * 12:00 - 13:00 Lunch Break
 * 13:00 - 13:30 : Work continue 
 * 13:30- 14:00: Talk with "Ivanov Mikhail from SMHI"
-**Notes: ** Misha has presented the downscale work using a convolution neural network entitled "EC-Earth3 downscaling using ML in the European domain". Convolution NN needs more data as compared to the Diffusion model. Diffusion model can work with less data and it creates synthetic data.
+### Notes
+
+- **Notes: Misha has presented the downscale work using a convolution neural network entitled "EC-Earth3 downscaling using ML in the European domain". 
+* Convolution NN needs more data as compared to the Diffusion model. 
+* Diffusion model can work with less data and it creates synthetic data.
 
 
 * 14:00 - 17:00 : Work continue
