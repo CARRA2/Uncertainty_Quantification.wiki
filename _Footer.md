@@ -13,8 +13,8 @@
 | Per Dahlgren             | MET Norway       | Mon         | Thu        | onsite | -                                 |       |
 | Jelena Bojarova           | SMHI             | Mon         | Thu        | onsite | -                                 |       |
 | Kasper Tølløse           | DMI              | Mon         | Thu        | onsite | -                                 |       |
-| Harald Schyberg          | MET Norway       | Mon         | Thu        | onsite | -                                 |       |
-| Eivind Stoylen           | MET Norway       | Mon         | Thu        | onsite | -                                 |       |
+| Harald Schyberg          | MET Norway       | Mon         | Thu        | online | -                                 |       |
+| Eivind Stoylen           | MET Norway       | Mon         | Thu        | online | -                                 |       |
 
 ## Agenda/topics
 * Machine learning for CARRA-2 Uncertainty Quantification
