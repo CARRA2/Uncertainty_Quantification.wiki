@@ -23,7 +23,7 @@
 ### Monday
 
 * 9:00 - 9:30 Welcome participants
-*9:30 - 10:30 Overview and plan of the Uncertainty Quantification using Machine Learning/ Deep learning Diffusion Model (DM) approach. (common discussion and a presentation by Swapan Mallick)
+* 9:30 - 10:30 Overview and plan of the Uncertainty Quantification using Machine Learning/ Deep learning Diffusion Model (DM) approach. (common discussion and a presentation by Swapan Mallick)
 * 10:30 - 11:00 Coffee break
 * 11:00 - 12:00 Discussion on below topics Data structure, formats and storage, GitHub Repository ECMWF GPU
 * 12:00 - 13:00 Lunch
