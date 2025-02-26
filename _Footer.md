@@ -51,10 +51,6 @@
 
 * Additionally, xarray can directly load netCDF files, so you might be able to work with your existing data without any modifications. However, in our situation, we needed to rechunk the data to focus on the specific variables we intended to train on. This meant that each timestep was represented as a single chunk containing all the selected variables and grid points together.
 
-* https://github.com/mllam/neural-lam/blob/main/neural_lam/datastore/mdp.py#L69
-
-* https://github.com/mllam/neural-lam/blob/main/neural_lam/weather_dataset.py#L479
-
 
 * 10:30 - 11:00 Coffee break
 * 11:00 - 12:00 Work continue 
