@@ -23,7 +23,7 @@
 ### Monday
 
 * 9:00 - 9:30 Welcome participants
-* 9:30 - 10:30 Overview and plan of the Uncertainty Quantification using Machine Learning/ Deep learning Diffusion Model (DM) approach. (common discussion and a presentation by Swapan Mallick)
+* 9:30 - 10:30 Overview and plan of the Uncertainty Quantification using Machine Learning/ Deep learning Diffusion Model (DM) approach. (common discussion and a presentation by [Swapan Mallick] (https://docs.google.com/presentation/d/1cQOhF0ZAQHWvaMwhv4Kz4pCUkV2E2oUZjhE7EMZ-9rw/edit?usp=sharing)
 ### Notes
  * A prototype has been developed to create an ML/DL-based tool for calculating uncertainty quantification between the ERA5 ensemble dataset and the CARRA2 ensemble dataset.
 * Access and use of GPU platform and need for ML training/support
