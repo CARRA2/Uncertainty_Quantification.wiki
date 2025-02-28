@@ -1,4 +1,4 @@
-# 1st Working Week on Uncertainty Estimation: 10-13 February 2025.
+# 1st Working Week on AI/ML Uncertainty Estimation: 10-13 February 2025.
 
 - When: 10-13 February 2025
 - Location: [Sankt Kjelds Pl. 11, 2100 Copenhagen ](https://maps.app.goo.gl/uyVCNjAGRzJjnrJWA)
