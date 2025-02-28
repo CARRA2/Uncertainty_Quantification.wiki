@@ -25,17 +25,11 @@
 * 9:00 - 9:30 Welcome participants
 * 9:30 - 10:30 Overview and plan of the Uncertainty Quantification using Machine Learning/ Deep learning Diffusion Model (DM) approach. (common discussion and a presentation by  Swapan Mallick [(link)](https://docs.google.com/presentation/d/1cQOhF0ZAQHWvaMwhv4Kz4pCUkV2E2oUZjhE7EMZ-9rw/edit?usp=sharing)
 ### Notes
- * A prototype has been developed to create an ML/DL-based tool for calculating uncertainty quantification between the ERA5 ensemble dataset and the CARRA2 ensemble dataset.
-* Access and use of GPU platform and need for ML training/support
-* Access of common data storage for pre-processed data.
-* Data fetching for training from MARS for ERA5-EPS and ECFS for CARRA2 ensembles
-* Data fetching from MARS with ERA5 EPS and with CARRA2 data (for production).
-* Allocatable staff resources and need for training, GPU profiling and for optimization. 
-* Delivery time requirement.
+ * A prototype has been developed to create an ML/DL-based tool for calculating uncertainty quantification between the ERA5 ensemble dataset and the CARRA2 ensemble dataset. Access and use of GPU platform and need for ML training/support. Access of common data storage for pre-processed data. Data fetching for training from MARS for ERA5-EPS and ECFS for CARRA2 ensembles. Data fetching from MARS with ERA5 EPS and with CARRA2 data (for production). Allocatable staff resources and need for training, GPU profiling and for optimization. Delivery time requirement.
 
 * 10:30 - 11:00 Coffee break
 * 11:00 - 12:00 Discussion on below topics Data structure, formats and storage, GitHub Repository ECMWF GPU
-* 12:00 - 13:00 Lunch
+* 12:00 - 13:00 Lunch Break
 * 13:00 - 17:00 Update GitHub repository (PR) with multiple python code to pre-process data and compute probabilistic uncertainty. Spatial Distribution of Ensemble Standard deviation (SPREAD), and Ensemble mean.
 *
 
@@ -68,9 +62,9 @@
 
 ### Wednesday
 * 9:30 - 10:30: Work continue
-* 10:30 - 11:00 Coffee break 
+* 10:30 - 11:00 Coffee Break 
 * 11:00 - 12:00 Work continues with the ML/DM model.
-* 12:00 - 13:00 Lunch 
+* 12:00 - 13:00 Lunch Break
 * 13:00 - 14:00 Work continues with the ML/DM model. 
 * 14:00-17:00 Meeting with Harald
 
@@ -80,7 +74,7 @@
 * 11:00 - 12:00 Work continues with the ML/DM model. 
 * 12:00 - 13:00 Lunch 
 * 13:00 - 14:00 Work continues with the ML/DM model. 
-* 14:00-16:00 Meeting with ECMWF colleagues
+* 14:00-16:00 Meeting with ECMWF colleagues (Andras Horanyi)
 
 
 
