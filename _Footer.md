@@ -89,6 +89,7 @@
 
 ## Pictures
 
-*[Group Picture](https://drive.google.com/file/d/13Lq8p08BiRcAeysfoyt6FOlLUe6AiXZh/view?usp=sharing)
+*[Group Picture1](https://drive.google.com/file/d/1AdbPQsph63b-gWyjdX1T9zVFDKG3EqY2/view?usp=sharing)
+*[Group Picture2](https://drive.google.com/file/d/13Lq8p08BiRcAeysfoyt6FOlLUe6AiXZh/view?usp=sharing)
 *[BB](https://drive.google.com/file/d/1OgEb3p7Ef84ff5ksGBceb2fbCtQdl9Va/view?usp=sharing)
 
